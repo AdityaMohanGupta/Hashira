@@ -93,9 +93,7 @@ public class Main {
                 xMat[i][j] = x.pow(j);
             yVec[i] = points.get(i).y;
         }
-        // But in usual Shamir: row = [1, x, x^2, ..., x^{k-1}]
-        // But if you want standard polynomial: [x^{k-1},...,1], then reverse Powers
-        // We want [x^{k-1},...,x^1,1]
+        
         for (int i = 0; i < k; i++) {
             BigInteger x = points.get(i).x;
             for (int j = 0; j < k; j++)
